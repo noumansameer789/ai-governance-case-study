@@ -1,21 +1,9 @@
-# AI governance case study: 2018 autonomous-vehicle fatality
+# Ai governance case study
 
-An MSc governance portfolio examining the 2018 Uber autonomous-vehicle fatality
-through Fast Track and Process-Based Governance lenses.
+This small study is now presented with the other engineering studies in the [consolidated portfolio](https://github.com/noumansameer789/noumansameer789/tree/main/engineering-studies/ai-governance-case-study).
 
-## Core argument
+## Scope
 
-The failure cannot be reduced to one classifier error. The safety chain combined
-diluted accountability, disabled or weakened safeguards, unreliable
-human-in-the-loop monitoring and an operating context that made timely recovery
-unrealistic.
+A short independent portfolio summary and assurance checklist informed by an MSc case study. The assessed essay is not published.
 
-## Evidence standard
-
-- Separate documented facts from inference.
-- Attribute every chronology claim to a primary investigation or official record.
-- Distinguish model performance, system safety and governance accountability.
-- Avoid publishing private course materials or assessor feedback.
-
-`docs/review-checklist.md` provides a reusable assurance checklist for future
-AI systems. The full assessed essay is intentionally not published.
+The existing source remains here for traceability. This is a study, not an additional completed deployed product.
