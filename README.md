@@ -1,4 +1,4 @@
-# Ai governance case study
+# AI governance case study
 
 This small study is now presented with the other engineering studies in the [consolidated portfolio](https://github.com/noumansameer789/noumansameer789/tree/main/engineering-studies/ai-governance-case-study).
 
